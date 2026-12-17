@@ -58,7 +58,7 @@ SQLite and in-memory vector scoring keep the prototype runnable locally. A full 
 
 ## Deploy a live demo on Render
 
-The root `render.yaml` defines a free, read-only web service that serves the built website and FastAPI from one URL. `deploy/start_render.sh` starts the API and seeds the six verified pilot records from `data/seed_corpus.json` on each fresh instance. If Param 2 credentials are absent, the demo starts in keyword-only mode; add a rotated, valid team key under Render Environment settings to enable Param 2 hybrid search. Never put that key in GitHub or chat.
+Live demo: https://krushi-connect.onrender.com/. The root `render.yaml` defines a free, read-only web service that serves the built website and FastAPI from one URL. `deploy/start_render.sh` starts the API and seeds the six verified pilot records from `data/seed_corpus.json` on each fresh instance. If Param 2 credentials are absent, the live demo currently runs in keyword-only mode; add a rotated, valid team key and the team-issued endpoint settings under Render Environment settings to enable Param 2 hybrid search. Never put that key in GitHub or chat.
 
 The free service has an ephemeral filesystem and may spin down when idle. Its SQLite data is recreated from the seed corpus at startup; new uploads are disabled on the public demo. Cold starts can take around a minute. The service limits the public demo to 100 searches per running instance per 24-hour window. This is a hackathon demo configuration, not durable production hosting.
 
