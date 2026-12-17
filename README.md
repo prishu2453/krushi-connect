@@ -56,6 +56,14 @@ FastAPI ── SQLite (documents, page passages, relationships)
 
 SQLite and in-memory vector scoring keep the prototype runnable locally. A full public corpus will need PostgreSQL/pgvector, object storage, robust ingestion jobs, source change monitoring and review workflows.
 
+## Deploy a live demo on Render
+
+The root `render.yaml` defines a free, read-only web service that serves the built website and FastAPI from one URL. `deploy/start_render.sh` starts the API and seeds the six verified pilot records from `data/seed_corpus.json` on each fresh instance. If Param 2 credentials are absent, the demo starts in keyword-only mode; add a rotated, valid team key under Render Environment settings to enable Param 2 hybrid search. Never put that key in GitHub or chat.
+
+The free service has an ephemeral filesystem and may spin down when idle. Its SQLite data is recreated from the seed corpus at startup; new uploads are disabled on the public demo. Cold starts can take around a minute. The service limits the public demo to 100 searches per running instance per 24-hour window. This is a hackathon demo configuration, not durable production hosting.
+
+To deploy, open Render, create a Blueprint, select `prishu2453/krushi-connect` on branch `main`, and use the root `render.yaml`. Confirm that the plan shown is Free before creating the service.
+
 ## Run from a clean checkout
 
 Krushi Connect is an official-record search pilot, not a complete all-India service. Its current seed set has six records from Union sources and Haryana State sources. It supports 23 tested query languages (the 22 Scheduled languages plus English); the interface menu offers all 23 options, with core interface copy in Marathi, Hindi and English. Some detailed screens remain in English, and other interface selections use English fallback; query-language choices remain available for all 23. The per-language tests are retrieval smoke checks, not quality certification.

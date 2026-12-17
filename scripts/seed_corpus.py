@@ -37,6 +37,8 @@ existing_status, existing_body = request("/api/documents")
 if existing_status != 200:
     raise SystemExit(f"Could not list documents: HTTP {existing_status} {existing_body}")
 existing = {row["document_id"] for row in existing_body.get("documents", [])}
+if not body.get('param2_configured'):
+    print('Param 2 is not configured; pilot records will be available in keyword-only mode.')
 
 for record in SOURCES:
     ident = record["document_id"]
@@ -51,10 +53,11 @@ for record in SOURCES:
         if code != 200:
             raise SystemExit(f"Metadata migration failed for {ident}: HTTP {code} {result}")
         print(f"METADATA UPDATED {ident}")
-    code, result = request(f"/api/embeddings/index/{urllib.parse.quote(ident, safe='')}", "POST", {})
-    if code != 200:
-        raise SystemExit(f"Indexing failed for {ident}: HTTP {code} {result}")
-    print(f"INDEXED {ident}: {result.get('embedded_passages')} new passages at {result.get('dimensions')} dimensions")
+    if body.get('param2_configured'):
+        code, result = request(f"/api/embeddings/index/{urllib.parse.quote(ident, safe='')}", "POST", {})
+        if code != 200:
+            raise SystemExit(f"Indexing failed for {ident}: HTTP {code} {result}")
+        print(f"INDEXED {ident}: {result.get('embedded_passages')} new passages at {result.get('dimensions')} dimensions")
 
 code, result = request("/api/status")
 print(f"CORPUS documents={result['documents']} passages={result['passages']} verified_relationships={result['relationships']}")

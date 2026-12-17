@@ -1,0 +1,38 @@
+services:
+  - type: web
+    name: krushi-connect
+    runtime: python
+    plan: free
+    buildCommand: npm ci && npm run build && python -m pip install -r requirements.txt
+    startCommand: bash deploy/start_render.sh
+    healthCheckPath: /api/status
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: GR_SUTRA_DB
+        value: /tmp/gr_sutra.sqlite3
+      - key: KRUSHI_READ_ONLY
+        value: "1"
+      - key: KRUSHI_SEARCH_LIMIT
+        value: "100"
+      - key: PARAM2_BASE_URL
+        sync: false
+      - key: PARAM2_ENDPOINT
+        sync: false
+      - key: PARAM2_METHOD
+        sync: false
+      - key: PARAM2_API_KEY
+        sync: false
+      - key: PARAM2_AUTH_HEADER_NAME
+        sync: false
+      - key: PARAM2_AUTH_SCHEME
+        sync: false
+      - key: PARAM2_USER_AGENT
+        sync: false
+      - key: PARAM2_REQUEST_TEMPLATE
+        sync: false
+      - key: PARAM2_VECTOR_PATH
+        sync: false
+      - key: PARAM2_DIMENSIONS
+        sync: false

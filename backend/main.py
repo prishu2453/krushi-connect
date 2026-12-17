@@ -5,6 +5,8 @@ from datetime import date
 from pathlib import Path
 from typing import Any, Literal
 from fastapi import FastAPI, HTTPException, UploadFile, File
+from fastapi.responses import JSONResponse
+from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 from dotenv import load_dotenv
@@ -17,6 +19,21 @@ DB_PATH = Path(os.getenv('GR_SUTRA_DB', 'data/gr_sutra.sqlite3'))
 DB_PATH.parent.mkdir(parents=True, exist_ok=True)
 app = FastAPI(title='Krushi Connect API', version='0.1.0', description='Official-record search pilot for agriculture support records.')
 app.add_middleware(CORSMiddleware, allow_origins=['http://127.0.0.1:5173','http://localhost:5173'], allow_methods=['GET','POST','PUT'], allow_headers=['Content-Type'])
+
+_search_times:list[float]=[]
+@app.middleware('http')
+async def public_demo_guard(request, call_next):
+    if os.getenv('KRUSHI_READ_ONLY')=='1':
+        if request.method in {'POST','PUT','PATCH','DELETE'} and request.url.path not in {'/api/search','/api/compare'}:
+            return JSONResponse({'detail':'The public pilot is read-only.'},status_code=403)
+        if request.method=='POST' and request.url.path=='/api/search':
+            now=time.time()
+            _search_times[:]=[stamp for stamp in _search_times if stamp>now-86400]
+            limit=max(1,int(os.getenv('KRUSHI_SEARCH_LIMIT','100')))
+            if len(_search_times)>=limit:
+                return JSONResponse({'detail':'The public demo search limit has been reached. Please try again tomorrow.'},status_code=429)
+            _search_times.append(now)
+    return await call_next(request)
 
 def db():
     con=sqlite3.connect(DB_PATH); con.row_factory=sqlite3.Row
@@ -156,7 +173,7 @@ def status():
     con=db(); docs=con.execute('select count(*) from documents').fetchone()[0]; passages=con.execute('select count(*) from passages').fetchone()[0]; rels=con.execute("select count(*) from relationships where verification_status='Verified'").fetchone()[0]
     jurisdictions=[dict(r) for r in con.execute('select jurisdiction_level,state_code,count(*) document_count from documents group by jurisdiction_level,state_code').fetchall()]; con.close()
     con=db(); audit=record_audit(con); coverage=pilot_coverage(con); con.close()
-    return {'ready':True,'documents':docs,'passages':passages,'relationships':rels,'jurisdictions':jurisdictions,'pilot_coverage':coverage,'record_audit':audit,'insufficient_evidence_threshold':max(0.48,float(os.getenv('GR_SUTRA_MIN_SCORE','0.48'))),'param2_configured':configured(),'dimensions':os.getenv('PARAM2_DIMENSIONS','2048'),'runtime_models':['BharatGen Param 2 Embedding'] if configured() else [],'search_modes':['keyword']+(['Param 2 semantic + keyword'] if configured() else [])}
+    return {'ready':True,'documents':docs,'passages':passages,'relationships':rels,'jurisdictions':jurisdictions,'pilot_coverage':coverage,'record_audit':audit,'insufficient_evidence_threshold':max(0.48,float(os.getenv('GR_SUTRA_MIN_SCORE','0.48'))),'param2_configured':configured(),'write_enabled':os.getenv('KRUSHI_READ_ONLY')!='1','dimensions':os.getenv('PARAM2_DIMENSIONS','2048'),'runtime_models':['BharatGen Param 2 Embedding'] if configured() else [],'search_modes':['keyword']+(['Param 2 semantic + keyword'] if configured() else [])}
 
 def tokens(s:str): return re.findall(r'[\w\u0900-\u097f]+',s.casefold(),re.UNICODE)
 def cosine(a:list[float],b:list[float])->float:
@@ -374,3 +391,8 @@ async def import_pdf(file:UploadFile=File(...)):
     except ImportError:raise HTTPException(503,'Install PyMuPDF to extract PDF text: pip install pymupdf')
     except Exception as exc:raise HTTPException(400,'Could not read this PDF. Check that the file is valid and not password protected.') from exc
     return {'filename':file.filename,'page_count':len(pages),'pages':pages,'note':'PDF metadata has not been verified or imported. Scanned or empty pages are marked unavailable; no OCR was run.'}
+
+
+DIST_DIR=Path(__file__).resolve().parents[1]/'dist'
+if DIST_DIR.is_dir():
+    app.mount('/',StaticFiles(directory=str(DIST_DIR),html=True),name='frontend')
