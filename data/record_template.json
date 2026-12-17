@@ -1,0 +1,53 @@
+{
+  "template_version": 1,
+  "instructions": "Replace every placeholder with values checked against an official source. Keep verified_date null and verification_status Unverified until a person checks the official page. applicable_conditions must be exact source-backed statements; use [] when none are stated. Never invent source URLs or dates.",
+  "required_fields": [
+    "title",
+    "jurisdiction",
+    "scheme_name",
+    "source_name",
+    "source_url",
+    "verified_date",
+    "applicable_conditions",
+    "passages[].passage_text"
+  ],
+  "scheme_name_examples_from_pilot": [
+    "PM-KISAN",
+    "PMFBY",
+    "Kisan Credit Card (KCC)",
+    "State scheme name as shown by its official issuer"
+  ],
+  "record": {
+    "document_id": "REPLACE_WITH_STABLE_ID",
+    "gr_number": "REPLACE_WITH_SOURCE_IDENTIFIER_OR_EMPTY_STRING",
+    "title": "REPLACE_WITH_OFFICIAL_TITLE",
+    "department": "REPLACE_WITH_ISSUING_DEPARTMENT",
+    "scheme_name": "REPLACE_WITH_OFFICIAL_SCHEME_NAME",
+    "source_name": "REPLACE_WITH_OFFICIAL_PORTAL_OR_ISSUER_NAME",
+    "jurisdiction": {
+      "level": "union",
+      "region_code": null
+    },
+    "source_url": "",
+    "verified_date": null,
+    "applicable_conditions": [],
+    "publication_date": null,
+    "effective_date": null,
+    "verification_status": "Unverified",
+    "document_status": "Source not yet verified",
+    "document_type": "Official government record",
+    "language": "English",
+    "original_pdf_url": null,
+    "translation_url": null,
+    "page_count": 1,
+    "data_source": "REPLACE_WITH_OFFICIAL_REPOSITORY_NAME",
+    "passages": [
+      {
+        "page_number": 1,
+        "section": null,
+        "passage_text": "REPLACE_WITH_VERBATIM_EXTRACTED_SOURCE_TEXT",
+        "extraction_status": "text_extracted"
+      }
+    ]
+  }
+}

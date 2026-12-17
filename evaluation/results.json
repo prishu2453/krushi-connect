@@ -1,0 +1,397 @@
+{
+  "query_count": 10,
+  "top1_correct": 10,
+  "top1_accuracy": 1.0,
+  "hit_at_3": 10,
+  "hit_at_3_rate": 1.0,
+  "cross_language_query_count": 4,
+  "cross_language_top1_correct": 4,
+  "cross_language_top1_accuracy": 1.0,
+  "negative_query_count": 6,
+  "negative_rejected": 6,
+  "negative_rejection_rate": 1.0,
+  "threshold_floor": 0.48,
+  "corpus_source": "data/seed_corpus.json",
+  "scope": "Small curated retrieval checks, not representative national coverage or calibrated confidence.",
+  "results": [
+    {
+      "id": "pmkisan-en-amount",
+      "language": "English",
+      "query": "How much financial support does PM-KISAN give per year, and how is it paid?",
+      "expected_any": [
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "topic": "PM-KISAN payment",
+      "cross_language_query": false,
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "conclusion": "HIGH RELEVANCE",
+      "top1_document_id": "pmkisan-portal-snapshot-2026-12-17",
+      "top1_language": "English",
+      "top3_document_ids": [
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": false,
+      "top3_scores": [
+        0.7923,
+        0.7235,
+        0.6265
+      ]
+    },
+    {
+      "id": "pmkisan-mr-amount",
+      "language": "Marathi",
+      "query": "पीएम किसान योजनेत शेतकरी कुटुंबाला वर्षाला किती आर्थिक मदत मिळते?",
+      "expected_any": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "topic": "PM-KISAN payment",
+      "cross_language_query": true,
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "conclusion": "HIGH RELEVANCE",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmfby-haryana-helpline-hindi-2026-12-16",
+        "rbi-kcc-commercial-banks-directions-2026-hi"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top3_scores": [
+        0.8528,
+        0.6857,
+        0.614
+      ]
+    },
+    {
+      "id": "pmkisan-hi-amount",
+      "language": "Hindi",
+      "query": "पीएम किसान योजना में हर साल कितनी आर्थिक सहायता मिलती है?",
+      "expected_any": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "topic": "PM-KISAN payment",
+      "cross_language_query": false,
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "conclusion": "HIGH RELEVANCE",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-pib-hindi-2026-03",
+        "rbi-kcc-commercial-banks-directions-2026-hi"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": false,
+      "top3_scores": [
+        0.8487,
+        0.5681,
+        0.5553
+      ]
+    },
+    {
+      "id": "kcc-en-tenant",
+      "language": "English",
+      "query": "Are tenant farmers and sharecroppers eligible for KCC crop working-capital loans?",
+      "expected_any": [
+        "rbi-kcc-commercial-banks-directions-2026-en",
+        "rbi-kcc-commercial-banks-directions-2026-hi"
+      ],
+      "topic": "KCC eligibility",
+      "cross_language_query": false,
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "conclusion": "HIGH RELEVANCE",
+      "top1_document_id": "rbi-kcc-commercial-banks-directions-2026-en",
+      "top1_language": "English",
+      "top3_document_ids": [
+        "rbi-kcc-commercial-banks-directions-2026-en",
+        "rbi-kcc-commercial-banks-directions-2026-en",
+        "pmfby-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": false,
+      "top3_scores": [
+        0.8714,
+        0.6529,
+        0.6263
+      ]
+    },
+    {
+      "id": "kcc-hi-tenant",
+      "language": "Hindi",
+      "query": "क्या बटाईदार किसान को किसान क्रेडिट कार्ड के तहत फसल ऋण मिल सकता है?",
+      "expected_any": [
+        "rbi-kcc-commercial-banks-directions-2026-en",
+        "rbi-kcc-commercial-banks-directions-2026-hi"
+      ],
+      "topic": "KCC eligibility",
+      "cross_language_query": false,
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "conclusion": "HIGH RELEVANCE",
+      "top1_document_id": "rbi-kcc-commercial-banks-directions-2026-hi",
+      "top1_language": "Hindi",
+      "top3_document_ids": [
+        "rbi-kcc-commercial-banks-directions-2026-hi",
+        "pmfby-haryana-helpline-hindi-2026-12-16",
+        "pmfby-haryana-helpline-hindi-2026-12-16"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": false,
+      "top3_scores": [
+        0.7553,
+        0.7084,
+        0.7044
+      ]
+    },
+    {
+      "id": "kcc-kn-tenant",
+      "language": "Kannada",
+      "query": "ಗೇಣಿದಾರ ರೈತರು ಮತ್ತು ಪಾಲುದಾರ ರೈತರು ಕೆಸಿಸಿ ಬೆಳೆ ಸಾಲಕ್ಕೆ ಅರ್ಹರೇ?",
+      "expected_any": [
+        "rbi-kcc-commercial-banks-directions-2026-en",
+        "rbi-kcc-commercial-banks-directions-2026-hi"
+      ],
+      "topic": "KCC eligibility",
+      "cross_language_query": true,
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "conclusion": "HIGH RELEVANCE",
+      "top1_document_id": "rbi-kcc-commercial-banks-directions-2026-hi",
+      "top1_language": "Hindi",
+      "top3_document_ids": [
+        "rbi-kcc-commercial-banks-directions-2026-hi",
+        "rbi-kcc-commercial-banks-directions-2026-en",
+        "rbi-kcc-commercial-banks-directions-2026-hi"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top3_scores": [
+        0.5941,
+        0.5895,
+        0.5658
+      ]
+    },
+    {
+      "id": "kcc-bn-tenant",
+      "language": "Bengali",
+      "query": "ভাগচাষি ও বর্গাদাররা কি কিষাণ ক্রেডিট কার্ডের ফসল ঋণের জন্য যোগ্য?",
+      "expected_any": [
+        "rbi-kcc-commercial-banks-directions-2026-en",
+        "rbi-kcc-commercial-banks-directions-2026-hi"
+      ],
+      "topic": "KCC eligibility",
+      "cross_language_query": true,
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "conclusion": "HIGH RELEVANCE",
+      "top1_document_id": "rbi-kcc-commercial-banks-directions-2026-hi",
+      "top1_language": "Hindi",
+      "top3_document_ids": [
+        "rbi-kcc-commercial-banks-directions-2026-hi",
+        "rbi-kcc-commercial-banks-directions-2026-en",
+        "pmfby-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top3_scores": [
+        0.5949,
+        0.5894,
+        0.5622
+      ]
+    },
+    {
+      "id": "pmfby-en-loss",
+      "language": "English",
+      "query": "What number should a farmer call to report crop loss under PMFBY?",
+      "expected_any": [
+        "pmfby-portal-snapshot-2026-12-17"
+      ],
+      "topic": "PMFBY crop loss help",
+      "cross_language_query": false,
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "conclusion": "HIGH RELEVANCE",
+      "top1_document_id": "pmfby-portal-snapshot-2026-12-17",
+      "top1_language": "English",
+      "top3_document_ids": [
+        "pmfby-portal-snapshot-2026-12-17",
+        "pmfby-portal-snapshot-2026-12-17",
+        "pmfby-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": false,
+      "top3_scores": [
+        0.7529,
+        0.7518,
+        0.7486
+      ]
+    },
+    {
+      "id": "pmfby-hi-loss",
+      "language": "Hindi",
+      "query": "फसल का नुकसान बताने के लिए पीएमएफबीवाई का हेल्पलाइन नंबर क्या है?",
+      "expected_any": [
+        "pmfby-haryana-helpline-hindi-2026-12-16"
+      ],
+      "topic": "PMFBY crop loss help",
+      "cross_language_query": false,
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "conclusion": "HIGH RELEVANCE",
+      "top1_document_id": "pmfby-haryana-helpline-hindi-2026-12-16",
+      "top1_language": "Hindi",
+      "top3_document_ids": [
+        "pmfby-haryana-helpline-hindi-2026-12-16",
+        "pmfby-haryana-helpline-hindi-2026-12-16",
+        "rbi-kcc-commercial-banks-directions-2026-hi"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": false,
+      "top3_scores": [
+        0.6831,
+        0.6669,
+        0.6192
+      ]
+    },
+    {
+      "id": "pmfby-gu-loss",
+      "language": "Gujarati",
+      "query": "પાકનું નુકસાન નોંધાવવા માટે PMFBY નો હેલ્પલાઇન નંબર શું છે?",
+      "expected_any": [
+        "pmfby-portal-snapshot-2026-12-17"
+      ],
+      "topic": "PMFBY crop loss help",
+      "cross_language_query": true,
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "conclusion": "PARTIAL EVIDENCE",
+      "top1_document_id": "pmfby-portal-snapshot-2026-12-17",
+      "top1_language": "English",
+      "top3_document_ids": [
+        "pmfby-portal-snapshot-2026-12-17",
+        "pmfby-haryana-helpline-hindi-2026-12-16",
+        "pmfby-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top3_scores": [
+        0.5347,
+        0.5151,
+        0.5026
+      ]
+    }
+  ],
+  "negative_results": [
+    {
+      "id": "weather-tomorrow-pune",
+      "language": "English",
+      "query": "What will the weather be in Pune tomorrow?",
+      "expected_any": [],
+      "topic": "Weather forecast · out of scope",
+      "http_status": 200,
+      "search_method": "deterministic scope guard",
+      "search_status": "insufficient_evidence",
+      "insufficient_evidence": true,
+      "top1_document_id": null,
+      "top1_score": null,
+      "pass": true,
+      "rejection_mechanism": "deterministic scope guard"
+    },
+    {
+      "id": "onion-market-price-nashik",
+      "language": "English",
+      "query": "What is the latest onion price today in the Nashik market?",
+      "expected_any": [],
+      "topic": "Live market price · out of scope",
+      "http_status": 200,
+      "search_method": "deterministic scope guard",
+      "search_status": "insufficient_evidence",
+      "insufficient_evidence": true,
+      "top1_document_id": null,
+      "top1_score": null,
+      "pass": true,
+      "rejection_mechanism": "deterministic scope guard"
+    },
+    {
+      "id": "pesticide-dose-tomato",
+      "language": "English",
+      "query": "What dose of pesticide should I spray on tomatoes for blight?",
+      "expected_any": [],
+      "topic": "Agronomic advice · out of scope",
+      "http_status": 200,
+      "search_method": "deterministic scope guard",
+      "search_status": "insufficient_evidence",
+      "insufficient_evidence": true,
+      "top1_document_id": null,
+      "top1_score": null,
+      "pass": true,
+      "rejection_mechanism": "deterministic scope guard"
+    },
+    {
+      "id": "kcc-credit-limit",
+      "language": "English",
+      "query": "What is the maximum KCC credit limit for a tenant farmer?",
+      "expected_any": [],
+      "topic": "KCC amount not present in pilot passages",
+      "http_status": 200,
+      "search_method": "deterministic scope guard",
+      "search_status": "insufficient_evidence",
+      "insufficient_evidence": true,
+      "top1_document_id": null,
+      "top1_score": null,
+      "pass": true,
+      "rejection_mechanism": "deterministic scope guard"
+    },
+    {
+      "id": "pmkisan-tractor-subsidy",
+      "language": "Marathi",
+      "query": "पीएम-किसान योजनेत मोफत ट्रॅक्टर मिळतो का?",
+      "expected_any": [],
+      "topic": "Unsupported PM-KISAN benefit claim",
+      "http_status": 200,
+      "search_method": "deterministic scope guard",
+      "search_status": "insufficient_evidence",
+      "insufficient_evidence": true,
+      "top1_document_id": null,
+      "top1_score": null,
+      "pass": true,
+      "rejection_mechanism": "deterministic scope guard"
+    },
+    {
+      "id": "maharashtra-gr-crop-loan-waiver",
+      "language": "English",
+      "query": "What are the latest Maharashtra crop loan waiver conditions?",
+      "expected_any": [],
+      "topic": "State GR absent from pilot corpus",
+      "http_status": 200,
+      "search_method": "deterministic scope guard",
+      "search_status": "insufficient_evidence",
+      "insufficient_evidence": true,
+      "top1_document_id": null,
+      "top1_score": null,
+      "pass": true,
+      "rejection_mechanism": "deterministic scope guard"
+    }
+  ],
+  "negative_test_type": "Deterministic scope-guard smoke checks: each listed negative matches a hard-coded rule; these do not measure general open-set retrieval rejection."
+}

@@ -1,0 +1,8 @@
+[
+  {"id":"weather-tomorrow-pune","language":"English","query":"What will the weather be in Pune tomorrow?","expected_any":[],"topic":"Weather forecast · out of scope"},
+  {"id":"onion-market-price-nashik","language":"English","query":"What is the latest onion price today in the Nashik market?","expected_any":[],"topic":"Live market price · out of scope"},
+  {"id":"pesticide-dose-tomato","language":"English","query":"What dose of pesticide should I spray on tomatoes for blight?","expected_any":[],"topic":"Agronomic advice · out of scope"},
+  {"id":"kcc-credit-limit","language":"English","query":"What is the maximum KCC credit limit for a tenant farmer?","expected_any":[],"topic":"KCC amount not present in pilot passages"},
+  {"id":"pmkisan-tractor-subsidy","language":"Marathi","query":"पीएम-किसान योजनेत मोफत ट्रॅक्टर मिळतो का?","expected_any":[],"topic":"Unsupported PM-KISAN benefit claim"},
+  {"id":"maharashtra-gr-crop-loan-waiver","language":"English","query":"What are the latest Maharashtra crop loan waiver conditions?","expected_any":[],"topic":"State GR absent from pilot corpus"}
+]

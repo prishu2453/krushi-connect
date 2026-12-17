@@ -1,0 +1,238 @@
+[
+  {
+    "document_id": "pmkisan-portal-snapshot-2026-12-17",
+    "gr_number": "PM-KISAN portal snapshot 2026-12-17",
+    "title": "Pradhan Mantri Kisan Samman Nidhi · official farmer portal",
+    "department": "Department of Agriculture and Farmers Welfare",
+    "document_type": "Official scheme portal record",
+    "language": "English",
+    "original_pdf_url": "https://pmkisan.gov.in/",
+    "source_url": "https://pmkisan.gov.in/",
+    "data_source": "Official PM-KISAN portal, accessed 2026-12-17",
+    "verification_status": "Verified",
+    "document_status": "Official portal snapshot · accessed 2026-12-17",
+    "scheme_name": "PM-KISAN",
+    "source_name": "PM-KISAN official portal",
+    "applicable_conditions": [
+      "State/UT administrations identify eligible farmer families under the published scheme guidelines."
+    ],
+    "verified_date": "2026-12-17",
+    "jurisdiction": {
+      "level": "union",
+      "region_code": null
+    },
+    "passages": [
+      {
+        "page_number": 1,
+        "section": "PM-KISAN Scheme · official portal",
+        "passage_text": "PM Kisan is a Central Sector scheme with 100% funding from Government of India. It has become operational from 1.12.2018. Under the scheme an income support of 6,000/- per year in three equal installments will be provided to all land holding farmer families. Definition of family for the scheme is husband, wife and minor children. State Government and UT administration will identify the farmer families which are eligible for support as per scheme guidelines. The fund will be directly transferred to the bank accounts of the beneficiaries.",
+        "extraction_status": "text_extracted"
+      },
+      {
+        "page_number": 1,
+        "section": "PM-KISAN · eKYC",
+        "passage_text": "eKYC is MANDATORY for PMKISAN Registered Farmers.",
+        "extraction_status": "text_extracted"
+      }
+    ]
+  },
+  {
+    "document_id": "pmfby-portal-snapshot-2026-12-17",
+    "gr_number": "PMFBY portal snapshot 2026-12-17",
+    "title": "PMFBY: crop insurance and crop-loss help",
+    "department": "Department of Agriculture and Farmers Welfare",
+    "document_type": "Official scheme portal record",
+    "language": "English",
+    "original_pdf_url": "https://pmfby.gov.in/",
+    "source_url": "https://pmfby.gov.in/",
+    "data_source": "Official Pradhan Mantri Fasal Bima Yojana portal, accessed 2026-12-17",
+    "verification_status": "Verified",
+    "document_status": "Official portal snapshot · accessed 2026-12-17",
+    "scheme_name": "PMFBY",
+    "source_name": "Pradhan Mantri Fasal Bima Yojana official portal",
+    "applicable_conditions": [],
+    "verified_date": "2026-12-17",
+    "jurisdiction": {
+      "level": "union",
+      "region_code": null
+    },
+    "passages": [
+      {
+        "page_number": 1,
+        "section": "PMFBY portal · apply for crop insurance",
+        "passage_text": "Are you a farmer & want to apply for Crop Insurance ? Then Click Below ! Farmer Corner Access Apply for Crop Insurance by yourself Enroll Now.",
+        "extraction_status": "text_extracted"
+      },
+      {
+        "page_number": 1,
+        "section": "PMFBY portal · crop-loss reporting",
+        "passage_text": "Raise Queries, tell us about your Grievances & Report loss of Crop. Call us at 14447. Krishi Rakshak Portal & Helpline (KRPH) Tell us about your Grievances & Report loss of Crop. Explore Now.",
+        "extraction_status": "text_extracted"
+      }
+    ]
+  },
+  {
+    "document_id": "rbi-kcc-commercial-banks-directions-2026-en",
+    "gr_number": "RBI/FIDD/2026-27/402",
+    "title": "RBI Commercial Banks Kisan Credit Card Directions, 2026 (English)",
+    "department": "Reserve Bank of India · Financial Inclusion and Development Department",
+    "publication_date": "2026-06-19",
+    "document_type": "RBI Directions",
+    "language": "English",
+    "original_pdf_url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=13522",
+    "source_url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=13522",
+    "data_source": "Official RBI notification page, accessed 2026-12-17",
+    "verification_status": "Verified",
+    "document_status": "Published 2026-06-19 · applies to loans sanctioned from 2027-01-01",
+    "scheme_name": "Kisan Credit Card (KCC)",
+    "source_name": "Reserve Bank of India",
+    "applicable_conditions": [
+      "The cited direction lists owner cultivators, tenant farmers, oral lessees, sharecroppers, and qualifying SHGs/JLGs for crop-production working-capital loans."
+    ],
+    "verified_date": "2026-12-17",
+    "jurisdiction": {
+      "level": "union",
+      "region_code": null
+    },
+    "passages": [
+      {
+        "page_number": 1,
+        "section": "Paragraph 2 · commencement",
+        "passage_text": "The Directions shall be applicable to loans sanctioned under the KCC Scheme with effect from January 01, 2027. Loans sanctioned prior to the said date shall continue to be governed by the extant guidelines till maturity / next renewal.",
+        "extraction_status": "text_extracted"
+      },
+      {
+        "page_number": 1,
+        "section": "Paragraph 8 · purpose and tenure",
+        "passage_text": "Under the KCC Scheme, banks shall extend credit to eligible borrowers for their farming and other needs as indicated below in the form of a composite facility with a tenure of six years: (1) Short term credit requirements for cultivation of crops; (2) Short term credit requirements for allied activities.",
+        "extraction_status": "text_extracted"
+      },
+      {
+        "page_number": 1,
+        "section": "Paragraph 12 · crop-loan eligibility",
+        "passage_text": "The following shall be eligible to avail credit for working capital requirements for cultivation of crops: (1) Farmers (individual / joint borrowers), who are owner cultivators; (2) Tenant farmers, oral lessees, and sharecroppers; and (3) Self-Help Groups (SHGs) and Joint Liability Groups (JLGs) of farmers / cultivators including tenant farmers, oral lessees, and sharecroppers.",
+        "extraction_status": "text_extracted"
+      },
+      {
+        "page_number": 1,
+        "section": "Paragraph 23 · collateral",
+        "passage_text": "Banks shall waive collateral security and margin requirements for agricultural loans including loans for allied activities up to ₹2 lakh per borrower.",
+        "extraction_status": "text_extracted"
+      }
+    ]
+  },
+  {
+    "document_id": "rbi-kcc-commercial-banks-directions-2026-hi",
+    "gr_number": "आरबीआई/एफआईडीडी/2026-27/402",
+    "title": "भारतीय रिज़र्व बैंक · वाणिज्यिक बैंक किसान क्रेडिट कार्ड निदेश, 2026",
+    "department": "भारतीय रिज़र्व बैंक · वित्तीय समावेशन और विकास विभाग",
+    "publication_date": "2026-06-19",
+    "document_type": "आरबीआई निदेश",
+    "language": "Hindi",
+    "original_pdf_url": "https://www.rbi.org.in/hindi/scripts/Notifications.aspx?ID=8335",
+    "source_url": "https://www.rbi.org.in/hindi/scripts/Notifications.aspx?ID=8335",
+    "data_source": "भारतीय रिज़र्व बैंक की आधिकारिक अधिसूचना, 2026-12-17 को देखा गया",
+    "verification_status": "Verified",
+    "document_status": "19-06-2026 को जारी · 01-01-2027 से लागू",
+    "scheme_name": "Kisan Credit Card (KCC)",
+    "source_name": "Reserve Bank of India",
+    "applicable_conditions": [
+      "The cited direction lists owner cultivators, tenant farmers, oral lessees, sharecroppers, and qualifying SHGs/JLGs for crop-production working-capital loans."
+    ],
+    "verified_date": "2026-12-17",
+    "jurisdiction": {
+      "level": "union",
+      "region_code": null
+    },
+    "passages": [
+      {
+        "page_number": 1,
+        "section": "पैरा 2 · प्रारंभ",
+        "passage_text": "यह निदेश 1 जनवरी, 2027 से किसान क्रेडिट कार्ड (केसीसी) योजना के अंतर्गत स्वीकृत ऋणों पर लागू होंगे। उक्त तिथि से पूर्व स्वीकृत ऋण अपनी परिपक्वता / अगली नवीनीकरण तक वर्तमान प्रचलित दिशानिर्देशों के अधीन संचालित होंगे।",
+        "extraction_status": "text_extracted"
+      },
+      {
+        "page_number": 1,
+        "section": "पैरा 8 · प्रयोजन और अवधि",
+        "passage_text": "केसीसी योजना के अंतर्गत बैंक पात्र उधारकर्ताओं को उनकी खेती और नीचे दर्शायी गयी अन्य आवश्यकताओं के लिए छह वर्ष की अवधि का ऋण एक सम्मिश्र सुविधा के रूप में प्रदान करेंगे: (1) फसलों की खेती के लिए अल्पावधिक ऋण आवश्यकताएं; (2) संबद्ध कार्यकलापों के लिए अल्पावधिक ऋण आवश्यकताएं।",
+        "extraction_status": "text_extracted"
+      },
+      {
+        "page_number": 1,
+        "section": "पैरा 12 · फसल ऋण पात्रता",
+        "passage_text": "निम्नलिखित फसल उत्पादन हेतु कार्यशील पूंजी ऋण प्राप्त करने के पात्र होंगे: (1) कृषक (व्यक्ति/ संयुक्त उधारकर्ता), जो खेतिहर मालिक हैं; (2) काश्तकार, अलिखित पट्टेदार, और बंटाईदार; तथा (3) कृषकों/ खेतिहरों, जिनके अंतर्गत काश्तकार, अलिखित पट्टेदार, और बंटाईदार भी शामिल हैं, के स्वयं सहायता समूह (एसएचजी) और संयुक्त देयता समूह (जेएलजी)।",
+        "extraction_status": "text_extracted"
+      },
+      {
+        "page_number": 1,
+        "section": "पैरा 23 · संपार्श्विक",
+        "passage_text": "बैंक, प्रत्येक उधारकर्ता के लिए ₹2 लाख तक के कृषि ऋणों, जिनके अंतर्गत संबद्ध कार्यकलापों के ऋण भी शामिल हैं, के लिए संपार्श्विक प्रतिभूति और मार्जिन संबंधी अपेक्षाओं में छूट प्रदान करेंगे.",
+        "extraction_status": "text_extracted"
+      }
+    ]
+  },
+  {
+    "document_id": "pmkisan-pib-hindi-2026-03",
+    "gr_number": "PIB Backgrounder · 26 March 2026",
+    "title": "भारतीय कृषि में लचीली उत्पादन प्रणालियाँ · पीएम-किसान संदर्भ",
+    "department": "Press Information Bureau, Ministry of Agriculture and Farmers Welfare",
+    "publication_date": "2026-03-26",
+    "document_type": "Official press backgrounder",
+    "language": "Hindi",
+    "original_pdf_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245964&lang=2&reg=48",
+    "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245964&lang=2&reg=48",
+    "data_source": "Official Press Information Bureau Hindi backgrounder, accessed 2026-12-17; PM-KISAN statement only",
+    "verification_status": "Verified",
+    "document_status": "Official Hindi source · published 2026-03-26",
+    "scheme_name": "PM-KISAN",
+    "source_name": "Press Information Bureau (PIB)",
+    "applicable_conditions": [
+      "The cited passage states benefits for each eligible farmer family; it does not enumerate exclusion categories."
+    ],
+    "verified_date": "2026-12-17",
+    "jurisdiction": {
+      "level": "union",
+      "region_code": null
+    },
+    "passages": [
+      {
+        "page_number": 1,
+        "section": "प्रधानमंत्री किसान सम्मान निधि · वार्षिक सहायता",
+        "passage_text": "प्रधानमंत्री किसान सम्मान निधि (पी एम-किसान) एक केंद्रीय क्षेत्र की योजना है, जिसके अंतर्गत प्रत्येक पात्र किसान परिवार को प्रतिवर्ष 6,000 रुपये की वित्तीय सहायता प्रदान की जाती है। यह राशि 2,000 रुपये की तीन समान किस्तों में, डीबीटी (प्रत्यक्ष लाभ अंतरण) के माध्यम से किसानों के आधार-लिंक्ड बैंक खातों में हस्तांतरित की जाती है।",
+        "extraction_status": "text_extracted"
+      }
+    ]
+  },
+  {
+    "document_id": "pmfby-haryana-helpline-hindi-2026-12-16",
+    "gr_number": "Haryana PRMS release 12213 · 16 December 2026",
+    "title": "प्रधानमंत्री फसल बीमा योजना · फसल नुकसान की सूचना",
+    "department": "Agriculture and Farmers Welfare Department, Haryana",
+    "publication_date": "2026-12-16",
+    "document_type": "Official state press release",
+    "language": "Hindi",
+    "original_pdf_url": "https://prms.prharyana.gov.in/press-release/12213",
+    "source_url": "https://prms.prharyana.gov.in/press-release/12213",
+    "data_source": "Official Haryana PRMS press release 12213, accessed 2026-12-17; only crop-loss reporting excerpt indexed",
+    "verification_status": "Verified",
+    "document_status": "Official Haryana release · local guidance; verify current conditions with PMFBY",
+    "scheme_name": "PMFBY",
+    "source_name": "Haryana Public Relations and Information Department (PRMS)",
+    "applicable_conditions": [
+      "The cited Haryana release describes insured farmers reporting crop loss within 72 hours; this guidance is Haryana-specific."
+    ],
+    "verified_date": "2026-12-17",
+    "jurisdiction": {
+      "level": "state",
+      "region_code": "HR"
+    },
+    "passages": [
+      {
+        "page_number": 1,
+        "section": "बीमित फसल का नुकसान · सूचना और हेल्पलाइन",
+        "passage_text": "उन्होंने यह भी बताया कि बीमित किसान फसल खराब होने पर कृषि-रक्षक पोर्टल पर टोल फ्री न0 14447 से अपनी खराब हुई फसल की सूचना 72 घंटे के अंदर दे सकता है जिसका सर्वे सम्बंधित बीमा कंपनी के प्रतिनिधि और कृषि विभाग के कर्मचारी द्वारा किसान की उपस्थिति में किया जाएगा। इसके उपरांत किसान को उसकी फसल नुकसान-प्रतिशत अनुसार मुआवजा देय होगा।",
+        "extraction_status": "text_extracted"
+      }
+    ]
+  }
+]

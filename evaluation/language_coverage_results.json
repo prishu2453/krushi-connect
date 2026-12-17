@@ -1,0 +1,424 @@
+{
+  "query_count": 23,
+  "top1_correct": 23,
+  "top1_accuracy": 1.0,
+  "hit_at_3": 23,
+  "hit_at_3_rate": 1.0,
+  "cross_language_query_count": 21,
+  "cross_language_top1_correct": 21,
+  "scope": "One hand-drafted PM-KISAN annual-support query per Param 2-listed language, against a two-record English/Hindi source set. Draft translations are not independently native-speaker reviewed; this is a narrow retrieval smoke test, not a language quality certification.",
+  "results": [
+    {
+      "language": "English",
+      "script": "Latin",
+      "query": "How much annual financial assistance does PM-KISAN provide to eligible farmer families?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-portal-snapshot-2026-12-17",
+      "top1_document_language": "English",
+      "top3_document_ids": [
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": false,
+      "top1_score": 0.7806
+    },
+    {
+      "language": "Assamese",
+      "script": "Assamese",
+      "query": "PM-কিষাণ আঁচনিয়ে যোগ্য কৃষক পৰিয়ালক বছৰি কিমান আৰ্থিক সহায় আগবঢ়ায়?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-portal-snapshot-2026-12-17",
+      "top1_document_language": "English",
+      "top3_document_ids": [
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.7781
+    },
+    {
+      "language": "Bengali",
+      "script": "Bengali",
+      "query": "পিএম-কিষাণ প্রকল্পে যোগ্য কৃষক পরিবারকে বছরে কত আর্থিক সহায়তা দেওয়া হয়?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.5954
+    },
+    {
+      "language": "Bodo",
+      "script": "Devanagari",
+      "query": "पीएम-किसान योजनायाव थिग किसान परिवारखौ बोसोराव बेसे रां मदद होयो?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmfby-haryana-helpline-hindi-2026-12-16",
+        "rbi-kcc-commercial-banks-directions-2026-hi"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.8436
+    },
+    {
+      "language": "Dogri",
+      "script": "Devanagari",
+      "query": "पीएम-किसान योजना च पात्र किसान परिवारें गी सालाना किन्ने पैसे दी सहायता मिलदी ऐ?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "rbi-kcc-commercial-banks-directions-2026-hi",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.8666
+    },
+    {
+      "language": "Gujarati",
+      "script": "Gujarati",
+      "query": "પીએમ-કિસાન યોજના પાત્ર ખેડૂત પરિવારોને દર વર્ષે કેટલી નાણાકીય સહાય આપે છે?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.6071
+    },
+    {
+      "language": "Hindi",
+      "script": "Devanagari",
+      "query": "पीएम-किसान योजना पात्र किसान परिवारों को हर साल कितनी आर्थिक सहायता देती है?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmfby-haryana-helpline-hindi-2026-12-16",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": false,
+      "top1_score": 0.8605
+    },
+    {
+      "language": "Kannada",
+      "script": "Kannada",
+      "query": "ಪಿಎಂ-ಕಿಸಾನ್ ಯೋಜನೆಯು ಅರ್ಹ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ಪ್ರತಿ ವರ್ಷ ಎಷ್ಟು ಆರ್ಥಿಕ ನೆರವು ನೀಡುತ್ತದೆ?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.5916
+    },
+    {
+      "language": "Kashmiri",
+      "script": "Perso-Arabic",
+      "query": "پی ایم کسان اسکیم اہل کسان خاندانن چھا سالانہ کتھ مالی مدد فراہم کران؟",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.6314
+    },
+    {
+      "language": "Konkani",
+      "script": "Devanagari",
+      "query": "पीएम-किसान योजनेखाली पात्र शेतकार कुटुंबाक दर वर्साक कितली आर्थिक मदत मेळटा?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmfby-haryana-helpline-hindi-2026-12-16",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.8506
+    },
+    {
+      "language": "Maithili",
+      "script": "Devanagari",
+      "query": "पीएम-किसान योजनामे पात्र किसान परिवारके सालमे कतेक आर्थिक सहायता देल जाइत अछि?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmfby-haryana-helpline-hindi-2026-12-16",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.8572
+    },
+    {
+      "language": "Malayalam",
+      "script": "Malayalam",
+      "query": "പി.എം-കിസാൻ പദ്ധതി അർഹരായ കർഷക കുടുംബങ്ങൾക്ക് വർഷത്തിൽ എത്ര സാമ്പത്തിക സഹായം നൽകുന്നു?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.5847
+    },
+    {
+      "language": "Manipuri",
+      "script": "Bengali",
+      "query": "পিএম-কিষাণ যোজনাদগী অয়াবা লৌমী ইমুংগী মতম অমদা করম্বা মশিংগী পাঙল থোকপগে?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmfby-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.5205
+    },
+    {
+      "language": "Marathi",
+      "script": "Devanagari",
+      "query": "पीएम-किसान योजनेत पात्र शेतकरी कुटुंबाला दरवर्षी किती आर्थिक मदत मिळते?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmfby-haryana-helpline-hindi-2026-12-16",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.856
+    },
+    {
+      "language": "Nepali",
+      "script": "Devanagari",
+      "query": "पीएम-किसान योजनाले योग्य किसान परिवारलाई वर्षमा कति आर्थिक सहायता दिन्छ?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmfby-haryana-helpline-hindi-2026-12-16",
+        "rbi-kcc-commercial-banks-directions-2026-hi"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.8599
+    },
+    {
+      "language": "Odia",
+      "script": "Odia",
+      "query": "ପିଏମ-କିସାନ ଯୋଜନା ଯୋଗ୍ୟ କୃଷକ ପରିବାରକୁ ପ୍ରତିବର୍ଷ କେତେ ଆର୍ଥିକ ସହାୟତା ଦିଏ?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.6087
+    },
+    {
+      "language": "Punjabi",
+      "script": "Gurmukhi",
+      "query": "ਪੀਐਮ-ਕਿਸਾਨ ਯੋਜਨਾ ਯੋਗ ਕਿਸਾਨ ਪਰਿਵਾਰਾਂ ਨੂੰ ਹਰ ਸਾਲ ਕਿੰਨੀ ਵਿੱਤੀ ਸਹਾਇਤਾ ਦਿੰਦੀ ਹੈ?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.6107
+    },
+    {
+      "language": "Sanskrit",
+      "script": "Devanagari",
+      "query": "प्रधानमन्त्री-किसान-योजना योग्येभ्यः कृषककुलेभ्यः प्रतिवर्षं कियती आर्थिकसहायता ददाति?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "rbi-kcc-commercial-banks-directions-2026-hi",
+        "pmfby-haryana-helpline-hindi-2026-12-16"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.8505
+    },
+    {
+      "language": "Santali",
+      "script": "Ol Chiki",
+      "query": "ᱯᱤᱹᱮᱢ-ᱠᱤᱥᱟᱱ ᱥᱠᱤᱢ ᱡᱚᱜᱽᱜᱚ ᱠᱤᱥᱟᱱ ᱚᱲᱟᱜ ᱠᱚ ᱥᱮᱨᱢᱟ ᱨᱮ ᱚᱠᱟ ᱞᱮᱠᱟ ᱜᱚᱲᱚ ᱮᱢᱟ?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.5639
+    },
+    {
+      "language": "Sindhi",
+      "script": "Arabic",
+      "query": "پي ايم-ڪسان رٿ اهل هاري خاندانن کي هر سال ڪيتري مالي مدد ڏئي ٿي؟",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.486
+    },
+    {
+      "language": "Tamil",
+      "script": "Tamil",
+      "query": "பிஎம்-கிசான் திட்டம் தகுதியுள்ள விவசாயக் குடும்பங்களுக்கு ஆண்டுக்கு எவ்வளவு நிதியுதவி வழங்குகிறது?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.5887
+    },
+    {
+      "language": "Telugu",
+      "script": "Telugu",
+      "query": "పీఎం-కిసాన్ పథకం అర్హులైన రైతు కుటుంబాలకు సంవత్సరానికి ఎంత ఆర్థిక సహాయం అందిస్తుంది?",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.6012
+    },
+    {
+      "language": "Urdu",
+      "script": "Arabic",
+      "query": "پی ایم کسان اسکیم اہل کسان خاندانوں کو ہر سال کتنی مالی امداد دیتی ہے؟",
+      "http_status": 200,
+      "search_method": "Param 2 semantic + keyword",
+      "top1_document_id": "pmkisan-pib-hindi-2026-03",
+      "top1_document_language": "Hindi",
+      "top3_document_ids": [
+        "pmkisan-pib-hindi-2026-03",
+        "pmkisan-portal-snapshot-2026-12-17",
+        "pmkisan-portal-snapshot-2026-12-17"
+      ],
+      "top1_correct": true,
+      "hit_at_3": true,
+      "cross_language_top1": true,
+      "top1_score": 0.6029
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+[
+  {
+    "id": "pmkisan-en-amount",
+    "language": "English",
+    "query": "How much financial support does PM-KISAN give per year, and how is it paid?",
+    "expected_any": [
+      "pmkisan-portal-snapshot-2026-12-17"
+    ],
+    "topic": "PM-KISAN payment",
+    "cross_language_query": false
+  },
+  {
+    "id": "pmkisan-mr-amount",
+    "language": "Marathi",
+    "query": "पीएम किसान योजनेत शेतकरी कुटुंबाला वर्षाला किती आर्थिक मदत मिळते?",
+    "expected_any": [
+      "pmkisan-pib-hindi-2026-03",
+      "pmkisan-portal-snapshot-2026-12-17"
+    ],
+    "topic": "PM-KISAN payment",
+    "cross_language_query": true
+  },
+  {
+    "id": "pmkisan-hi-amount",
+    "language": "Hindi",
+    "query": "पीएम किसान योजना में हर साल कितनी आर्थिक सहायता मिलती है?",
+    "expected_any": [
+      "pmkisan-pib-hindi-2026-03",
+      "pmkisan-portal-snapshot-2026-12-17"
+    ],
+    "topic": "PM-KISAN payment",
+    "cross_language_query": false
+  },
+  {
+    "id": "kcc-en-tenant",
+    "language": "English",
+    "query": "Are tenant farmers and sharecroppers eligible for KCC crop working-capital loans?",
+    "expected_any": [
+      "rbi-kcc-commercial-banks-directions-2026-en",
+      "rbi-kcc-commercial-banks-directions-2026-hi"
+    ],
+    "topic": "KCC eligibility",
+    "cross_language_query": false
+  },
+  {
+    "id": "kcc-hi-tenant",
+    "language": "Hindi",
+    "query": "क्या बटाईदार किसान को किसान क्रेडिट कार्ड के तहत फसल ऋण मिल सकता है?",
+    "expected_any": [
+      "rbi-kcc-commercial-banks-directions-2026-en",
+      "rbi-kcc-commercial-banks-directions-2026-hi"
+    ],
+    "topic": "KCC eligibility",
+    "cross_language_query": false
+  },
+  {
+    "id": "kcc-kn-tenant",
+    "language": "Kannada",
+    "query": "ಗೇಣಿದಾರ ರೈತರು ಮತ್ತು ಪಾಲುದಾರ ರೈತರು ಕೆಸಿಸಿ ಬೆಳೆ ಸಾಲಕ್ಕೆ ಅರ್ಹರೇ?",
+    "expected_any": [
+      "rbi-kcc-commercial-banks-directions-2026-en",
+      "rbi-kcc-commercial-banks-directions-2026-hi"
+    ],
+    "topic": "KCC eligibility",
+    "cross_language_query": true
+  },
+  {
+    "id": "kcc-bn-tenant",
+    "language": "Bengali",
+    "query": "ভাগচাষি ও বর্গাদাররা কি কিষাণ ক্রেডিট কার্ডের ফসল ঋণের জন্য যোগ্য?",
+    "expected_any": [
+      "rbi-kcc-commercial-banks-directions-2026-en",
+      "rbi-kcc-commercial-banks-directions-2026-hi"
+    ],
+    "topic": "KCC eligibility",
+    "cross_language_query": true
+  },
+  {
+    "id": "pmfby-en-loss",
+    "language": "English",
+    "query": "What number should a farmer call to report crop loss under PMFBY?",
+    "expected_any": [
+      "pmfby-portal-snapshot-2026-12-17"
+    ],
+    "topic": "PMFBY crop loss help",
+    "cross_language_query": false
+  },
+  {
+    "id": "pmfby-hi-loss",
+    "language": "Hindi",
+    "query": "फसल का नुकसान बताने के लिए पीएमएफबीवाई का हेल्पलाइन नंबर क्या है?",
+    "expected_any": [
+      "pmfby-haryana-helpline-hindi-2026-12-16"
+    ],
+    "topic": "PMFBY crop loss help",
+    "cross_language_query": false
+  },
+  {
+    "id": "pmfby-gu-loss",
+    "language": "Gujarati",
+    "query": "પાકનું નુકસાન નોંધાવવા માટે PMFBY નો હેલ્પલાઇન નંબર શું છે?",
+    "expected_any": [
+      "pmfby-portal-snapshot-2026-12-17"
+    ],
+    "topic": "PMFBY crop loss help",
+    "cross_language_query": true
+  }
+]
